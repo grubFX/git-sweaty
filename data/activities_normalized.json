@@ -16599,5 +16599,18 @@
     "start_date_local": "2026-11-20T16:48:14Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-22",
+    "distance": 36850.0,
+    "elevation_gain": 125.0,
+    "id": "21084786102",
+    "moving_time": 5605.0,
+    "name": "Baustellenkontrolle",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-22T12:35:07Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
