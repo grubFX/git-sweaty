@@ -16612,5 +16612,44 @@
     "start_date_local": "2026-11-22T12:35:07Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-24",
+    "distance": 902.4,
+    "elevation_gain": 10.5,
+    "id": "21109322443",
+    "moving_time": 356.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-24T17:41:49Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-24",
+    "distance": 728.4,
+    "elevation_gain": 3.9,
+    "id": "21109533381",
+    "moving_time": 385.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-24T17:58:55Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-24",
+    "distance": 17465.8,
+    "elevation_gain": 15.1,
+    "id": "21111565229",
+    "moving_time": 6999.0,
+    "name": "VCM Intervalltraining",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-24T18:37:12Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

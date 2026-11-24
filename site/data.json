@@ -8945,6 +8945,27 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "hour": 18,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16390,6 +16411,17 @@
           "distance": 7597.0,
           "elevation_gain": 21.2,
           "moving_time": 2876.0
+        },
+        "2026-11-24": {
+          "activity_ids": [
+            "21109322443",
+            "21109533381",
+            "21111565229"
+          ],
+          "count": 3,
+          "distance": 19096.6,
+          "elevation_gain": 29.5,
+          "moving_time": 7740.0
         }
       },
       "Swim": {
@@ -17265,7 +17297,7 @@
       }
     }
   },
-  "generated_at": "2026-11-24T02:00:27.737630+00:00",
+  "generated_at": "2026-11-24T23:46:31.458360+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/35238334",
   "repo": "grubFX/git-sweaty",
