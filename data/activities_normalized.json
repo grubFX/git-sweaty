@@ -16651,5 +16651,18 @@
     "start_date_local": "2026-11-24T18:37:12Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 5749.6,
+    "elevation_gain": 17.6,
+    "id": "21149116695",
+    "moving_time": 4488.0,
+    "name": "Zone 1 auf der Hauptallee",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T02:05:38Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
