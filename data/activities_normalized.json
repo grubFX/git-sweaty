@@ -16664,5 +16664,18 @@
     "start_date_local": "2026-11-28T02:05:38Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 7249.2,
+    "elevation_gain": 28.1,
+    "id": "21168449427",
+    "moving_time": 3086.0,
+    "name": "durchl\u00fcften",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T16:43:18Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
