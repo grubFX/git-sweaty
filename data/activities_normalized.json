@@ -16690,5 +16690,18 @@
     "start_date_local": "2026-12-01T17:55:04Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 12959.7,
+    "elevation_gain": 34.9,
+    "id": "21205512374",
+    "moving_time": 4973.0,
+    "name": "Nebenstra\u00dfen abklappern",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T18:27:17Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
