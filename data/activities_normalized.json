@@ -16716,5 +16716,18 @@
     "start_date_local": "2026-12-04T18:34:33Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 8308.8,
+    "elevation_gain": 29.6,
+    "id": "21239923168",
+    "moving_time": 3748.0,
+    "name": "wer Punschen kann, kann auch traben",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T16:21:17Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
