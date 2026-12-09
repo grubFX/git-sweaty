@@ -16729,5 +16729,18 @@
     "start_date_local": "2026-12-05T16:21:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 11658.7,
+    "elevation_gain": 38.4,
+    "id": "21271587043",
+    "moving_time": 2080.0,
+    "name": "zu grauslich drau\u00dfen \ud83e\udd76",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T11:33:05Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
