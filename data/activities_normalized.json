@@ -16859,5 +16859,18 @@
     "start_date_local": "2026-12-12T19:49:01Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 8300.0,
+    "elevation_gain": 22.9,
+    "id": "21333264599",
+    "moving_time": 6373.0,
+    "name": "Hendl Weihnachtsfeier Spaziergang",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-12T18:01:16Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

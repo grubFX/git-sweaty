@@ -9078,6 +9078,13 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 18,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -17495,17 +17502,18 @@
             "21319106996",
             "21322799514",
             "21323214077",
-            "21323706725"
+            "21323706725",
+            "21333264599"
           ],
-          "count": 6,
-          "distance": 10238.7,
-          "elevation_gain": 34.8,
-          "moving_time": 7917.0
+          "count": 7,
+          "distance": 18538.7,
+          "elevation_gain": 57.699999999999996,
+          "moving_time": 14290.0
         }
       }
     }
   },
-  "generated_at": "2026-12-13T05:50:09.108912+00:00",
+  "generated_at": "2026-12-14T05:26:54.165447+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/35238334",
   "repo": "grubFX/git-sweaty",
