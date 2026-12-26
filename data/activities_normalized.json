@@ -16963,5 +16963,18 @@
     "start_date_local": "2026-12-23T11:56:16Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 7078.5,
+    "elevation_gain": 170.3,
+    "id": "21474555039",
+    "moving_time": 2537.0,
+    "name": "mystisches Steinbachtal",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T14:34:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
